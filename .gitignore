@@ -1,0 +1,22 @@
+# ROS2 / colcon
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Bags / outputs (don’t commit)
+*.db3
+*.bag
+*.bag.active
+*.mcap
